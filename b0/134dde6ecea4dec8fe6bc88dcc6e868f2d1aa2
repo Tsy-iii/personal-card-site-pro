@@ -1,0 +1,66 @@
+README.md
+  s_9d1ddc4a226d96::t_0e3404b81d16bf 5-18 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a23aab7c286ec815f1a7535","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[5,18]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "b0134dde6ecea4dec8fe6bc88dcc6e868f2d1aa2",
+  "prompts": {},
+  "sessions": {
+    "s_9d1ddc4a226d96": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a2395d24f44ae15b89fb3ec",
+        "model": "gpt-5.5__dev"
+      },
+      "human_author": "Tsy-iii <306888470@qq.com>"
+    }
+  },
+  "attestation_metadata": {
+    "README.md": [
+      {
+        "hash": "s_9d1ddc4a226d96::t_0e3404b81d16bf",
+        "line_ranges": [
+          {
+            "Range": [
+              5,
+              18
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a23aab7c286ec815f1a7535",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  5,
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_9d1ddc4a226d96": {
+      "tool": "trae",
+      "conversation_id": "6a2395d24f44ae15b89fb3ec",
+      "session_id": "6a2395d24f44ae15b89fb3ec",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_9d1ddc4a226d96::t_0e3404b81d16bf": {
+      "tool": "trae",
+      "conversation_id": "6a2395d24f44ae15b89fb3ec",
+      "session_id": "6a2395d24f44ae15b89fb3ec",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
