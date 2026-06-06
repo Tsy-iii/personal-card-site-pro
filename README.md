@@ -2,6 +2,20 @@
 
 一个高端个人品牌单页官网，定位为 Software Test Engineer 向 AI Agent Test Development and Test Engineering 转型的专业展示站点。
 
+## 页面预览
+
+### Hero 首屏
+
+![Hero preview](docs/images/hero-preview.png)
+
+### Resume 简历区块
+
+![Resume preview](docs/images/resume-preview.png)
+
+### Work Experience 工作经历
+
+![Work experience preview](docs/images/work-experience-preview.png)
+
 ## 技术栈
 
 - React 18
